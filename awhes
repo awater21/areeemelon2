@@ -1,0 +1,168 @@
+
+local Players = game:GetService("Players")
+local HttpService = game:GetService("HttpService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+
+local LocalPlayer = Players.LocalPlayer
+local PlayerGui = LocalPlayer:WaitForChild("PlayerGui")
+
+local activeStratThread = nil
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/AmonguszzZ/AetherModded/refs/heads/main/AetherHub.lua"))()
+TDS:Loadout("Assassin", "None", "None", "None", "None")
+    TDS:Mode("PizzaParty")
+
+
+local function StartStrategy()
+wait(1.5)
+TDS:RemoveIndex()
+    TDS:VoteSkip(1, 13)
+TDS:Ready()
+  for i = 1, 5 do TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195, true) end 
+    TDS:Upgrade(1)
+    TDS:Upgrade(1)
+    TDS:Upgrade(2)
+    TDS:Upgrade(2)
+    TDS:Upgrade(3)
+    TDS:Upgrade(4)
+    TDS:Upgrade(4)
+    TDS:Upgrade(5)
+    TDS:Upgrade(5)
+    for i = 1, 28 do TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195, true) end 
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Ready()
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Upgrade(4)
+    TDS:Upgrade(4)
+    TDS:Upgrade(3)
+    TDS:Upgrade(3)
+    TDS:Upgrade(1)
+    TDS:Upgrade(1)
+    TDS:Upgrade(5)
+    TDS:Upgrade(5)
+    TDS:Upgrade(2)
+    TDS:Upgrade(2)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:VoteSkip(10)
+    TDS:VoteSkip(10)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:VoteSkip(11)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:VoteSkip(13)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    TDS:Place("Assassin", 4.1014790534973145, 1.0368709564208984, -35.87004470825195)
+    
+    for i = 1, 33 do
+        TDS:Sell(i)
+    end
+end
+
+local function GetMatchStatus()
+    local success, status = pcall(function()
+        local uiRoot = PlayerGui:FindFirstChild("ReactGameNewRewards")
+        if not uiRoot then return nil end
+
+        local mainFrame = uiRoot:FindFirstChild("Frame")
+        if not mainFrame or not mainFrame.Visible then return nil end
+
+        local gameOver = mainFrame:FindFirstChild("gameOver")
+        if not gameOver or not gameOver.Visible then return nil end
+
+        local rewardsScreen = gameOver:FindFirstChild("RewardsScreen")
+        if not rewardsScreen or not rewardsScreen.Visible then return nil end
+
+        local topBanner = rewardsScreen:FindFirstChild("RewardBanner")
+        if not topBanner then return nil end
+
+        local label = topBanner:FindFirstChild("textLabel") or topBanner:FindFirstChildOfClass("TextLabel")
+        if not label then return nil end
+
+        local txt = label.Text:upper()
+        if txt == "" then return nil end
+
+        if txt:find("TRIUMPH") or txt:find("VICTORY") or txt:find("WIN") then
+            return "WIN"
+        elseif txt:find("LOST") or txt:find("DEFEAT") or txt:find("FAIL") then
+            return "LOSS"
+        end
+        return nil
+    end)
+    
+    if success then return status end
+    return nil
+end
+
+task.spawn(function()
+    activeStratThread = task.spawn(StartStrategy)
+
+    while true do
+        task.wait(0.5)
+
+        local currentStatus = GetMatchStatus()
+        
+        if currentStatus == "LOSS" then
+            print("Loss detected! Stopping old thread...")
+
+            if activeStratThread and coroutine.status(activeStratThread) ~= "dead" then
+                task.cancel(activeStratThread)
+                activeStratThread = nil
+            end
+
+            -- Fires your exact block 3 times with a 1-second interval
+            print("Firing restart remote 3 times...")
+			wait(5.5)
+            for i = 1, 1 do
+				wait(1)
+                local Event = game:GetService("ReplicatedStorage").RemoteFunction
+                local Result = Event:InvokeServer(
+                    "Voting",
+                    "Skip"
+                )
+                local ExpectedResult = table.unpack({
+                    true
+                })
+                
+                if i < 1 then
+                    task.wait(1)
+                end
+            end
+
+            print("Waiting for match screen to clear...")
+            repeat 
+                task.wait(1) 
+            until GetMatchStatus() == nil
+
+            task.wait(5)
+
+            print("Starting new strategy match!")
+            activeStratThread = task.spawn(StartStrategy)
+        end
+    end
+end)
